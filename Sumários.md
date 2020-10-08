@@ -19,7 +19,7 @@ _06-10-2020_
 * SLIDES: [pi-51n-aula01.pdf](slides/pi-51n-aula01.pdf)
 
 
-## <a name="aula-03">Aula 03 - Scopes, Tipos</a>
+## <a name="aula-02">Aula 02 - Scopes, Tipos</a>
 _09-10-2020_
 
 * Análise das características da linguagem de programação Javascript como: **dinâmica**, **untyped**, e **interpretada**.
@@ -36,10 +36,11 @@ _09-10-2020_
    * `var` - scope da função onde é declarada. Recomendação de **NÃO** usar.
 * Sistema de tipos EcmaScript edição 6: `Object` e **Primitivos** (todos os outros que não são `Object`)
 * Tipos Primitivos: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
-* operador `typeof` e `instanceof`
 * **Objecto Literal**: `{ prop1: valor1, prop: valor2, …}`
 * **propriedades** são membros de um objecto que armazenam valores.
 
 
 ## <a name="aula-04">Aula 04 - Objectos e Funções</a>
 _12-10-2020_
+
+* operador `typeof` e `instanceof`
