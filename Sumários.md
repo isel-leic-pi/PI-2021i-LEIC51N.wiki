@@ -1,5 +1,6 @@
 **Aulas**
 * [Aula 01 - Apresentação](#aula-01)
+* [Aula 02 - Scopes, Tipos](#aula-02)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -20,7 +21,7 @@ _06-10-2020_
 
 
 ## <a name="aula-02">Aula 02 - Scopes, Tipos</a>
-_09-10-2020_
+_08-10-2020_
 
 * Análise das características da linguagem de programação Javascript como: **dinâmica**, **untyped**, e **interpretada**.
 * [Duck Typing](https://en.wikipedia.org/wiki/Duck_typing)
