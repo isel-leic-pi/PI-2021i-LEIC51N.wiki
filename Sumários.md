@@ -1,6 +1,7 @@
 **Aulas**
-* [Aula 01 - Apresentação](#aula-01)
-* [Aula 02 - Scopes, Tipos](#aula-02)
+* _06-10-2020_ - [Aula 01 - Apresentação](#aula-01)
+* _08-10-2020_ - [Aula 02 - Scopes, Tipos](#aula-02)
+* _12-10-2020_ - [Aula 03 - Funções, Objectos e _Prototype_](#aula-03)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -18,7 +19,6 @@ _06-10-2020_
 * Evolução histórica do Javascript desde o seu aparecimento em 1995 com o objectivo inicial de uma linguagem de _scripting_ para o **browser** até à sua execução no ambiente **Node.js**
 * Papel da linguagem Javascript como: alto nível (e.g. Java, C, etc) e intermédia (e.g. bytecodes, IL).
 * SLIDES: [pi-51n-aula01.pdf](slides/pi-51n-aula01.pdf)
-
 
 ## <a name="aula-02">Aula 02 - Scopes, Tipos</a>
 _08-10-2020_
@@ -39,9 +39,38 @@ _08-10-2020_
 * Tipos Primitivos: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
 * **Objecto Literal**: `{ prop1: valor1, prop: valor2, …}`
 * **propriedades** são membros de um objecto que armazenam valores.
+* SLIDES: [pi-52d-aula02.pdf](slides/pi-52d-aula02.pdf)
 
-
-## <a name="aula-04">Aula 04 - Objectos e Funções</a>
+## <a name="aula-03">Aula 03 - Funções, Objectos e _Prototype_</a>
 _12-10-2020_
 
-* operador `typeof` e `instanceof`
+* **Node.js**:
+  * = `AVE` +  gestão de dependencias (bibliotecas)
+  * = `V8 ` +  `NPM` _package manager_
+* **V8 JavaScript Engine** projecto _open-source_ de uma máquina virtual da Google, parte integrante do Browser Chrome, lançado em 2008.
+* **V8** como um **Ambiente Virtual de Execução** com as mesmas características de outros ambientes como JVM, ou CLR.
+* Os componentes são distribuídos em código fonte JavaScript, podendo o JavaScript ter também uma perspectiva de **linguagem intermédia** como _target_ de compiladores de linguagens como o TypeScript, Python, entre outras.
+***
+* Uma propriedade que armazena uma função é um **método**
+* **Função Construtora** --- tem uma **propriedade explícita** `prototype`.
+* Objecto ––– `constructor` –––\> função Construtora (código) ––– `prototype` –––\> objecto Protótipo.
+* O protótipo tem a semântica do **padrão de desenho Prototype**
+* O protótipo serve de “_modelo_” à criação de novos objectos
+* Exemplos de actualização do `prototype` e reflexo nos objectos com esse `prototype`
+* _Properties Lookup_ (**o objecto tem precedência sobre o protótipo**)
+   * Primeiro procura no objecto uma propriedade com o nome igual 
+   * Caso não encontre, então procura no `prototype` uma propriedade com esse nome
+***
+* **Funções** são **first-class objects** -- as funções têm todas funcionalidades que tem qualquer outro objecto JavaScript:
+   * Podem ser atribuídas a variáveis
+   * Podem ser passadas por parâmetro
+   * Podem ter propriedades definidas pelo programador (campos ou métodos)
+* **Funções** têm uma capacidade adicional sobre os objectos que é poderem ser **invocadas**.,
+***
+* Introspecção sobre objectos em Javascript  (comparação com Reflexão via .Net ou Java):
+   * Enumeração sobre nomes das propriedades  de um objecto – `for(var key in objRef)`
+   * Aceder a uma **propriedade** com nome dado por uma expressão: `obj[exp]`
+   * Chamar um método com nome dado por uma expressão: `obj[exp]()`
+***
+* SLIDES: [pi-51n-aula03.pdf](slides/pi-51n-aula03.pdf)
+* [TPC2](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-02)
