@@ -2,6 +2,7 @@
 * _06-10-2020_ - [Aula 01 - Apresentação](#aula-01)
 * _08-10-2020_ - [Aula 02 - Scopes, Tipos](#aula-02)
 * _12-10-2020_ - [Aula 03 - Funções, Objectos e _Prototype_](#aula-03)
+* _13-10-2020_ - [Aula 04 - Constructor, Prototype e Class](#aula-04)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -74,3 +75,29 @@ _12-10-2020_
 ***
 * SLIDES: [pi-51n-aula03.pdf](slides/pi-51n-aula03.pdf)
 * [TPC2](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-02)
+
+## <a name="aula-04">Aula 04 - Constructor, Prototype e Class</a>
+_13-10-2020_
+
+***
+* **Função Construtora**
+* Chamada realizada com o operador prefixo `new`
+* O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito
+* Associação de método de instância por via do **Prototype**
+  * e.g. `Point.prototype.module = function() {return Math.sqrt(this.x*this.x + this.y*this.y)}`
+***
+* Definição equivalente com `class` em ECMAScript 6
+* Os métodos correspondem a proprieades _not enumerable_ `<=>`:
+```js
+Object.defineProperty(Point.prototype, 'module', {
+    value: function() {
+        return Math.sqrt(this.x*this.x + this.y*this.y)
+    }
+})
+```
+***
+* Enumerar propriedades visíveis: `for(let propName in obj)`
+* Enumerar todas as propriedades: `for(let propName of  Object.getOwnPropertyNames(obj))`
+***
+* SLIDES: [pi-51n-aula04.pdf](slides/pi-51n-aula04.pdf)
+* [TPC3](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-03)
