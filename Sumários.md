@@ -137,5 +137,5 @@ Object.defineProperty(Point.prototype, 'module', {
   * As funções internas têm acesso às variáveis locais (parâmetros, ou não);
   * NESTE caso, o ciclo de vida das variáveis externas é prolongado (apenas se for usada a função interna).
 ***
-* SLIDES: [pi-52d-aula08.pdf](slides/pi-51n-aula08.pdf)
+* SLIDES: [pi-51n-aula08.pdf](slides/pi-51n-aula08.pdf)
 * [TPC4](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-04)
