@@ -163,7 +163,7 @@ Object.defineProperty(Point.prototype, 'module', {
 * `npm install <pkg> --save` -- download módulo `<pkg>` e actualiza `package.json`
 * repositório local `node_modules` -- Adicionar ao `.gitignore`
 * `npm install` -- download das bibliotecas especificadas em `package.json`
-
+***
 * **CommonJS** -- definição do formato dos módulos.
 * `require(‘nome’)` -- incorpora um módulo Node na forma de um objecto.
 * `module.exports`
