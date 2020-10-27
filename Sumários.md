@@ -200,5 +200,5 @@ Object.defineProperty(Point.prototype, 'module', {
 * Implementação de uma API assíncrona baseada em _callback_
 * Retornar o tamanho do ficheiro e outra função que calcula o somatório dos ficheiros.
 ****
-* [TPC5](/TPC#tpc-05)
+* [TPC5](TPC#tpc-05)
 * SLIDES: [pi-51n-aula12-dev-async-API](pi-51n-aula12-dev-async-API)
