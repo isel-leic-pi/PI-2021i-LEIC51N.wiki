@@ -9,6 +9,8 @@
 * _20-10-2020_ - [Aula 08 - _calling convention_](#aula-08)
 * _22-10-2020_ - [Aula 09 - Node.js](#aula-09)
 * _22-10-2020_ - [Aula 10 - Sync versus Async](#aula-10)
+* _26-10-2020_ - Aula 11 - Laboratório 1 - Functional Javascript Workshop
+* _27-10-2020_ - [Aula 12 - Developing asynchronous API](#aula-12)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -182,3 +184,21 @@ Object.defineProperty(Point.prototype, 'module', {
 ****
 [github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
 * SLIDES: [pi-51n-aula09.pdf](slides/pi-51n-aula09.pdf)
+
+
+## <a name="aula-12">Aula 12 - Developing asynchronous API</a>
+
+* Revisão do modelo Assíncrono baseado em _Callback_
+* Menção a outras formas de utilização de um modelo de chamada assíncrono (tratado na UC de Programação Concorrente):
+   * _Promises_
+   * `async`/`await`
+* Características do modelo de _callback_ do node.js: 
+    * `(err, data) => void`
+    * O _callback_ é o último parâmetro passado a um método assíncrono.
+    * Idioma: `if(err) return cb(err)`
+    * Em caso de sucesso: `cb(null, data)`
+* Implementação de uma API assíncrona baseada em _callback_
+* Retornar o tamanho do ficheiro e outra função que calcula o somatório dos ficheiros.
+****
+* [TPC5](/TPC#tpc-05)
+* SLIDES: [pi-51n-aula12-dev-async-API](pi-51n-aula12-dev-async-API)
