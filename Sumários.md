@@ -11,6 +11,9 @@
 * _22-10-2020_ - [Aula 10 - Sync versus Async](#aula-10)
 * _26-10-2020_ - Aula 11 - Laboratório 1 - Functional Javascript Workshop
 * _27-10-2020_ - [Aula 12 - Developing asynchronous API](#aula-12)
+* _30-10-2020_ - [Aula 13 - Web App and Enterprise Applications](#aula-13)
+* _30-10-2020_ - [Aula 14 - Service](#aula-14)
+
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
