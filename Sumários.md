@@ -13,6 +13,8 @@
 * _27-10-2020_ - [Aula 12 - Developing asynchronous API](#aula-12)
 * _30-10-2020_ - [Aula 13 - Web App and Enterprise Applications](#aula-13)
 * _30-10-2020_ - [Aula 14 - Service](#aula-14)
+* _02-10-2020_ - Aula 15 - Laboratório 5 - TPC06
+* _03-11-2020_ - Aula 16 - Laboratório 6 - TPC06 e workshop Learn you Node
 * _05-11-2020_ - [Aula 17 - Unit tests, coverage and mocks](#aula-17)
 * _05-11-2020_ - [Aula 18 - App Web and routing](#aula-18)
 
