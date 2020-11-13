@@ -1,23 +1,26 @@
 **Aulas**
-* _06-10-2020_ - [Aula 01 - Apresentação](#aula-01)
-* _08-10-2020_ - [Aula 02 - Scopes, Tipos](#aula-02)
-* _12-10-2020_ - [Aula 03 - Funções, Objectos e _Prototype_](#aula-03)
-* _13-10-2020_ - [Aula 04 - Constructor, Prototype e Class](#aula-04)
-* _15-10-2020_ - Aula 05 - Laboratório 1 - Functional Javascript Workshop
-* _15-10-2020_ - Aula 06 - Laboratório 2 - Functional Javascript Workshop
-* _19-10-2020_ - Aula 07 - Laboratório 3 - Functional Javascript Workshop
-* _20-10-2020_ - [Aula 08 - _calling convention_](#aula-08)
-* _22-10-2020_ - [Aula 09 - Node.js](#aula-09)
-* _22-10-2020_ - [Aula 10 - Sync versus Async](#aula-10)
-* _26-10-2020_ - Aula 11 - Laboratório 4 - Functional Javascript Workshop
-* _27-10-2020_ - [Aula 12 - Developing asynchronous API](#aula-12)
-* _30-10-2020_ - [Aula 13 - Web App and Enterprise Applications](#aula-13)
-* _30-10-2020_ - [Aula 14 - Service](#aula-14)
-* _02-10-2020_ - Aula 15 - Laboratório 5 - TPC06
-* _03-11-2020_ - Aula 16 - Laboratório 6 - TPC06 e workshop Learn you Node
-* _05-11-2020_ - [Aula 17 - Unit tests, coverage and mocks](#aula-17)
-* _05-11-2020_ - [Aula 18 - App Web and routing](#aula-18)
-* _10-11-2020_ - [Aula 20 - App Web and routing](#aula-20)
+* _06-10-2020_ - [Lesson 01 - Apresentação](#aula-01)
+* _08-10-2020_ - [Lesson 02 - Scopes, Tipos](#aula-02)
+* _12-10-2020_ - [Lesson 03 - Funções, Objectos e _Prototype_](#aula-03)
+* _13-10-2020_ - [Lesson 04 - Constructor, Prototype e Class](#aula-04)
+* _15-10-2020_ - Lesson 05 - Laboratório 1 - Functional Javascript Workshop
+* _15-10-2020_ - Lesson 06 - Laboratório 2 - Functional Javascript Workshop
+* _19-10-2020_ - Lesson 07 - Laboratório 3 - Functional Javascript Workshop
+* _20-10-2020_ - [Lesson 08 - _calling convention_](#aula-08)
+* _22-10-2020_ - [Lesson 09 - Node.js](#aula-09)
+* _22-10-2020_ - [Lesson 10 - Sync versus Async](#aula-10)
+* _26-10-2020_ - Lesson 11 - Laboratório 4 - Functional Javascript Workshop
+* _27-10-2020_ - [Lesson 12 - Developing asynchronous API](#aula-12)
+* _30-10-2020_ - [Lesson 13 - Web App and Enterprise Applications](#aula-13)
+* _30-10-2020_ - [Lesson 14 - Service](#aula-14)
+* _02-10-2020_ - Lesson 15 - Laboratório 5 - TPC06
+* _03-11-2020_ - Lesson 16 - Laboratório 6 - TPC06 e workshop Learn you Node
+* _05-11-2020_ - [Lesson 17 - Unit tests, coverage and mocks](#aula-17)
+* _05-11-2020_ - [Lesson 18 - App Web and routing](#aula-18)
+* _10-11-2020_ - [Lesson 20 - App Web and routing](#aula-20)
+* _12-11-2020_ - [Lesson 21 - App Web and Integration Tests](#aula-21)
+* _12-11-2020_ - [Lesson 22 - Express](#aula-22)
+* _16-11-2020_ - [Lesson 23 - Lab 8 - Implementing Vinyl web app and integration tests](#aula-23)
 
 **Livro de Referência**: 
 * [Eloquent JavaScript - 3rd editition (Marijn Haverbeke)](https://eloquentjavascript.net/)
@@ -25,7 +28,7 @@
 
 ---
 
-## <a name="aula-01">Aula 01 - Apresentação</a>
+## <a name="aula-01">Lesson 01 - Apresentação</a>
 _06-10-2020_
 
 * Apresentação da disciplina de Programação na Internet -- PI
@@ -36,7 +39,7 @@ _06-10-2020_
 * Papel da linguagem Javascript como: alto nível (e.g. Java, C, etc) e intermédia (e.g. bytecodes, IL).
 * SLIDES: [pi-51n-aula01.pdf](slides/pi-51n-aula01.pdf)
 
-## <a name="aula-02">Aula 02 - Scopes, Tipos</a>
+## <a name="aula-02">Lesson 02 - Scopes, Tipos</a>
 _08-10-2020_
 
 * Análise das características da linguagem de programação Javascript como: **dinâmica**, **untyped**, e **interpretada**.
@@ -57,7 +60,7 @@ _08-10-2020_
 * **propriedades** são membros de um objecto que armazenam valores.
 * SLIDES: [pi-52d-aula02.pdf](slides/pi-52d-aula02.pdf)
 
-## <a name="aula-03">Aula 03 - Funções, Objectos e _Prototype_</a>
+## <a name="aula-03">Lesson 03 - Funções, Objectos e _Prototype_</a>
 _12-10-2020_
 
 * **Node.js**:
@@ -91,7 +94,7 @@ _12-10-2020_
 * SLIDES: [pi-51n-aula03.pdf](slides/pi-51n-aula03.pdf)
 * [TPC2](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-02)
 
-## <a name="aula-04">Aula 04 - Constructor, Prototype e Class</a>
+## <a name="aula-04">Lesson 04 - Constructor, Prototype e Class</a>
 _13-10-2020_
 
 ***
@@ -118,7 +121,7 @@ Object.defineProperty(Point.prototype, 'module', {
 * [TPC3](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-03)
 
 
-## <a name="aula-08">Aula 08 - _calling convention_</a>
+## <a name="aula-08">Lesson 08 - _calling convention_</a>
 
 * As funções são declaradas como **literais** que criam um **valor função**. 3 formas:
   * função com nome e.g. `function foo() {}`
@@ -151,7 +154,7 @@ Object.defineProperty(Point.prototype, 'module', {
 * SLIDES: [pi-51n-aula08.pdf](slides/pi-51n-aula08.pdf)
 * [TPC4](https://github.com/isel-leic-pi/PI-2021i-LEIC52D/wiki/TPC#tpc-04)
 
-## <a name="aula-09">Aula 09 - Node.js</a>
+## <a name="aula-09">Lesson 09 - Node.js</a>
 
 * Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 * **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre. 
@@ -165,7 +168,7 @@ Object.defineProperty(Point.prototype, 'module', {
 [github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
 * SLIDES: [pi-51n-aula09.pdf](slides/pi-51n-aula09.pdf)
 
-## <a name="aula-10">Aula 10 - Sync versus Async</a>
+## <a name="aula-10">Lesson 10 - Sync versus Async</a>
 
 * `package.json`
 * `npm init`
@@ -193,7 +196,7 @@ Object.defineProperty(Point.prototype, 'module', {
 * SLIDES: [pi-51n-aula09.pdf](slides/pi-51n-aula09.pdf)
 
 
-## <a name="aula-12">Aula 12 - Developing asynchronous API</a>
+## <a name="aula-12">Lesson 12 - Developing asynchronous API</a>
 
 * Revisão do modelo Assíncrono baseado em _Callback_
 * Menção a outras formas de utilização de um modelo de chamada assíncrono (tratado na UC de Programação Concorrente):
@@ -210,7 +213,7 @@ Object.defineProperty(Point.prototype, 'module', {
 * [TPC5](TPC#tpc-05)
 * SLIDES: [pi-51n-aula12-dev-async-API](pi-51n-aula12-dev-async-API.pdf)
 
-## <a name="aula-13">Aula 13 - Web App and Enterprise Applications</a>
+## <a name="aula-13">Lesson 13 - Web App and Enterprise Applications</a>
 
 * Martin Fowler “_Enterprise applications are about the display, manipulation, and storage of large amounts of often complex data and the support or automation of business processes with that data_” [Fowler, 2003]. 
 * Simplistic view: &#128194; `-->` `Data Layer` `-->` `Domain` `-->` `UI` `-->` &#128100;
@@ -229,7 +232,7 @@ users.json File ---> fs     ---> users  /
 * [TPC6](TPC#tpc-06)
 * SLIDES: [pi-51n-aula13-services](slides/pi-51n-aula13-services.pdf)
 
-## <a name="aula-14">Aula 14 - Service</a>
+## <a name="aula-14">Lesson 14 - Service</a>
 
 * **vinyl** -- obter o top das músicas das bandas favoritas de um utilizador.
 * Implementação dos módulos da aplicação **vinyl**: 1. `lastfm`, 2. `users` e 3. `vinyl`:
@@ -241,7 +244,7 @@ users.json File ---> fs     ---> users  /
 * [TPC6](TPC#tpc-06)
 
 
-## <a name="aula-17">Aula 17 - Unit tests, coverage and mocks</a>
+## <a name="aula-17">Lesson 17 - Unit tests, coverage and mocks</a>
 
 * JavaScript Testing Frameworks: _nodeunit_, _mocha_, _jest_, etc
 * Using _jest_:
@@ -257,7 +260,7 @@ users.json File ---> fs     ---> users  /
   1. `jest.mock('urllib')`
   2. `urllib.request.mockImplementationOnce(function ....)`
 
-## <a name="aula-18">Aula 18 - App Web and routing</a>
+## <a name="aula-18">Lesson 18 - App Web and routing</a>
 
 * **URIs**, **Resources** and **Representation**
 * **Schemes**, e.g. _scheme_ `http://`-- protocolo http
@@ -283,7 +286,7 @@ POST   /vinyl/users/<username>/artists  => addArtist() // allows repetitions
 * [TPC7](TPC#tpc-07)
 * SLIDES: [pi-51n-aula18-web-app-and-routing](slides/pi-51n-aula18-web-app-and-routing.pdf)
 
-## <a name="aula-20">Aula 20 - App Web and routing</a>
+## <a name="aula-20">Lesson 20 - App Web and routing</a>
 
 * Some headers: _Host_; _content-type_; _content-length_;
 * **Internet Media Types** e.g. `text/xhtml`, `image/png`, `application/json`, etc (RFC2046)
@@ -300,3 +303,47 @@ POST   /vinyl/users/<username>/artists  => addArtist() // allows repetitions
 ****
 * [TPC8](TPC#tpc-08)
 * SLIDES: [pi-51n-aula18-web-app-and-routing](slides/pi-51n-aula18-web-app-and-routing.pdf)
+
+## <a name="aula-21">Lesson 21 - App Web and Integration Tests</a>
+
+* Solving the [TPC8](TPC#tpc-08)
+* Highlight the difference between changing the Resource versus its Representation
+***
+* Distinguish between Unit and Integration tests.
+* Mention different alternatives and approaches for integration tests of a web API.
+* E.g. Postman, frisby js
+* Validate responses status codes and JSON content.
+* `expect(handler, [...args])`
+* `handler`: `status`, `header` and `json`
+* Ensure that Web API server is running before starting tests.
+* `beforeAll(() => server = fork('./index', ... )`
+
+## <a name="aula-22">Lesson 22 - Express</a>
+
+* _Routing_ : `app.METHOD(PATH, HANDLER)`
+  * `app` is an instance of express.
+   * `METHOD` is an HTTP request method, in lowercase.
+   * `PATH` is a path on the server.
+   * `HANDLER` is the function executed when the route is matched.
+* `HANDLER` - handling _middleware_ function - `function(req, resp, next)`
+* `app.use(PATH, HANDLER)` - for any method.
+* `app.use(HANDLER)      ` - for any method and any path.
+* _route parameters_ - `/path/:param1/`
+* `req.params` - route parameters specified in path
+* `req.query` - query string parameters
+* `resp.send()` -- includes call to `end()` and `content-type` as HTML
+* `resp.json()` -- serializes (`JSON.stringify`) to  JSON and `content-type` as JSON.
+* Error Handler -- added at the end of the pipeline by default.
+* Error Handler custom - `function(err, req, resp, next)`
+***
+* Composing _pipelines_ through [express.Router](https://expressjs.com/en/api.html#router): 
+   * _A router object is an isolated instance of middleware and routes. You can think of it as a “mini-application,” capable only of performing middleware and routing functions. Every Express application has a built-in app router._
+***
+* [TPC9](TPC#tpc-09)
+
+## <a name="aula-23">Lesson 23 - Lab 8 - Implementing Vinyl web app and integration tests</a>
+
+* POST passing parameters in HTTP body rather than in query-string
+* [Using express `body-parser` middleware](http://expressjs.com/en/resources/middleware/body-parser.html)
+* `app.use(bodyParser.json())` for _application/json_
+* `app.use(bodyParser.multipart({ extended: false }))` for _application/x-www-form-urlencoded_
