@@ -1,6 +1,7 @@
 # PI LI51N 1º Semestre de 2020/2021
 
 * [Sumários](Sumários)
+* <a href="https://educast.fccn.pt/vod/channels/21t1yz7qzs" target="_blank">Gravações no Educast</a>
 * [Avaliação](Avaliação)
 * [Bibliografia](Bibliografia)
 * [TPC](TPC)
