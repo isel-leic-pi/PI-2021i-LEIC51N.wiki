@@ -20,12 +20,14 @@
 * _09-11-2020_ - Lesson 19 - Lab 7 - TPC07 adição de testes unitários JEST
 * _10-11-2020_ - [Lesson 20 - App Web and routing](#aula-20)
 * _12-11-2020_ - [Lesson 21 - App Web and Integration Tests](#aula-21)
-* _12-11-2020_ - [Lesson 22 - Express](#aula-22)
+* _12-11-2020_ - [Lesson 22 - Express](#aula-22) (Chap 7- Advantages of Express and Serving APIs)
 * _16-11-2020_ - [Lesson 23 - Lab 8 - Implementing Vinyl web app and integration tests](#aula-23)
 * _17-11-2020_ - Lesson 24 - Lab 9 - Implementing Vinyl web app and integration tests
 * _19-11-2020_ - Lesson 25 - Lab 10 - Assignment Part 1
 * _19-11-2020_ - Lesson 26 - Lab 11 - Assignment Part 1
-
+* _23-11-2020_ - Lesson 27 - Lab 12 - Assignment Part 1
+* _24-11-2020_ - Lesson 28 - Lab 13 - Assignment Part 1
+* _26-11-2020_ - [Lesson 29 - ElasticSearch](#aula-29) (Chap 6 -- Commanding Databases)
 
 
 **Livro de Referência**: 
@@ -346,6 +348,10 @@ POST   /vinyl/users/<username>/artists  => addArtist() // allows repetitions
    * _A router object is an isolated instance of middleware and routes. You can think of it as a “mini-application,” capable only of performing middleware and routing functions. Every Express application has a built-in app router._
 ***
 * [TPC9](TPC#tpc-09)
+***
+Node.js 8 the right way: 
+* Capítulo 7 - Advantages of Express
+* Capítulo 7 - Serving APIs with Express
 
 ## <a name="aula-23">Lesson 23 - Lab 8 - Implementing Vinyl web app and integration tests</a>
 
